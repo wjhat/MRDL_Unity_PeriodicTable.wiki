@@ -1,3 +1,3 @@
 This project has been forked from Microsoft's. The goal was to port the Periodic Table sample app to the Meta Quest 2, to eventually implement as a feature into our Senior Capstone project: https://github.com/reberaidan/VRLab 
 
-As of right now, the app can be built and run on the Quest 2. The interaction functionality is working with controllers or hand-tracking. However, there are many issues such as textures not loading, controllers appearing backwards, and the atom not able to be grabbed.
+There were many issues with the existing project without any modifications. As of right now, the app can be built and run on the Quest 2. The interaction functionality is working with controllers or hand-tracking. However, there are many issues such as textures not loading, controllers appearing backwards, and the atom not able to be grabbed.
